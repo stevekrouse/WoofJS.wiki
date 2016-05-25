@@ -1,8 +1,6 @@
-# WoofJS
+1. [What is WoofJS?](https://github.com/stevekrouse/WoofJS/wiki#what-is-woofjs)
 
-1. What is WoofJS?
-
-2. Getting Started
+2. [Getting Started](https://github.com/stevekrouse/WoofJS/wiki#getting-started)
 
 
 ## What is WoofJS?
