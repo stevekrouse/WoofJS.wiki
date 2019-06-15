@@ -29,6 +29,6 @@
 * Could do the CodePen thing. Featured projects, but instead of just doing ones that are the most popular, put random projects each week. Scratch only puts up the one with the most likes. 
 * Ok to like projects, maybe remove comments feature because people post mean things, try to point out every little thing about the game. You could have comments but if you could catch those mean ones - could write something on each comment that says, be nice.
 
-## If you would change on thing on Woof, what would it be?
+## If you would change one thing on Woof, what would it be?
 
 If it could sense that you're having trouble. NoticE how far you're going in each page, like 8 minutes left in chapter. Sense that if someone takes a really long time to do something, need more help could pop up.
