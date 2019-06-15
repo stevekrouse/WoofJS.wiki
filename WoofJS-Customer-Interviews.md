@@ -31,4 +31,4 @@
 
 ## If you could change one thing on Woof, what would it be?
 
-If it could sense that you're having trouble. NoticE how far you're going in each page, like 8 minutes left in chapter. Sense that if someone takes a really long time to do something, need more help could pop up.
+If it could sense that you're having trouble. Notice how far you're going in each page, like 8 minutes left in chapter. Sense that if someone takes a really long time to do something, need more help could pop up.
